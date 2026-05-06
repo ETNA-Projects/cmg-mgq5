@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Sphere Education - Roadmap GPE" company="Sphere Education" webLink="https://sphere-education.com" view-date="2025-01-01" view-index="0" gantt-divider-location="500" resource-divider-location="300" version="3.0" locale="fr_FR">
+    <description><![CDATA[Roadmap stratégique et opérationnelle du projet Sphere Education - Plateforme éducative SaaS avec IA responsable pour les établissements scolaires français.]]></description>
+    <view zooming-state="default:9" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="250" order="0"/>
+        <field id="tpd4" name="Date de début" width="75" order="1"/>
+        <field id="tpd5" name="Date de fin" width="75" order="2"/>
+        <field id="tpd7" name="Avancement" width="50" order="3"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="210" order="0"/>
+        <field id="1" name="Rôle" width="86" order="1"/>
+    </view>
+    <calendars base-id="Aucun">
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+
+        <!-- ================================================================ -->
+        <!-- PHASE 0 : RÉTROSPECTIVE - Année écoulée (Avr 2025 - Avr 2026)   -->
+        <!-- ================================================================ -->
+        <task id="1" name="PHASE 0 : Rétrospective (année écoulée)" color="#e6e6e6" meeting="false" start="2025-04-01" duration="260" complete="100" expand="true">
+
+            <task id="10" name="Conception &amp; Architecture" color="#8cb6ce" meeting="false" start="2025-04-01" duration="65" complete="100" expand="true">
+                <task id="11" name="Rédaction cahier des charges fonctionnel" color="#8cb6ce" meeting="false" start="2025-04-01" duration="15" complete="100" expand="true"/>
+                <task id="12" name="Choix stack technologique (React, NestJS, FastAPI)" color="#8cb6ce" meeting="false" start="2025-04-14" duration="10" complete="100" expand="true"/>
+                <task id="13" name="Architecture microservices &amp; modélisation BDD" color="#8cb6ce" meeting="false" start="2025-04-28" duration="20" complete="100" expand="true"/>
+                <task id="14" name="Mise en place monorepo NX &amp; CI/CD" color="#8cb6ce" meeting="false" start="2025-05-26" duration="15" complete="100" expand="true"/>
+                <task id="15" name="Configuration Keycloak (authentification)" color="#8cb6ce" meeting="false" start="2025-06-09" duration="10" complete="100" expand="true"/>
+            </task>
+
+            <task id="20" name="Développement Sprint 1 à 3" color="#99ccff" meeting="false" start="2025-06-23" duration="90" complete="100" expand="true">
+                <task id="21" name="Sprint 1 : Auth, CRUD utilisateurs, structure cours" color="#99ccff" meeting="false" start="2025-06-23" duration="15" complete="100" expand="true"/>
+                <task id="22" name="Sprint 2 : Gestion pédagogique (Enseignement/Chapitre/Leçon)" color="#99ccff" meeting="false" start="2025-07-14" duration="15" complete="100" expand="true"/>
+                <task id="23" name="Sprint 3 : IA Studio v1 (génération d'activités variées)" color="#99ccff" meeting="false" start="2025-08-04" duration="20" complete="100" expand="true"/>
+                <task id="24" name="Sprint 3 : Correction automatique des devoirs" color="#99ccff" meeting="false" start="2025-08-25" duration="15" complete="100" expand="true"/>
+                <task id="25" name="Sprint 3 : Tableaux de bord enseignant/élève v1" color="#99ccff" meeting="false" start="2025-09-15" duration="15" complete="100" expand="true"/>
+                <task id="26" name="Sprint 3 : Chatbot Aristote v1" color="#99ccff" meeting="false" start="2025-10-06" duration="15" complete="100" expand="true"/>
+            </task>
+
+            <task id="30" name="Infrastructure &amp; Sécurité" color="#cc99ff" meeting="false" start="2025-10-27" duration="40" complete="100" expand="true">
+                <task id="31" name="Déploiement VPS production &amp; monitoring" color="#cc99ff" meeting="false" start="2025-10-27" duration="15" complete="100" expand="true"/>
+                <task id="32" name="Mise en conformité RGPD (données mineurs)" color="#cc99ff" meeting="false" start="2025-11-17" duration="15" complete="100" expand="true"/>
+                <task id="33" name="Tests de charge &amp; sécurité" color="#cc99ff" meeting="false" start="2025-12-08" duration="10" complete="100" expand="true"/>
+            </task>
+
+            <task id="40" name="Communication &amp; Stratégie" color="#ffcc99" meeting="false" start="2025-11-03" duration="110" complete="100" expand="true">
+                <task id="41" name="Création site vitrine sphere-education.com" color="#ffcc99" meeting="false" start="2025-11-03" duration="20" complete="100" expand="true"/>
+                <task id="42" name="Rédaction manuel d'organisation (ISO 9001)" color="#ffcc99" meeting="false" start="2025-11-24" duration="30" complete="100" expand="true"/>
+                <task id="43" name="Prise de contact Mistral AI (partenariat RGPD)" color="#ffcc99" meeting="false" start="2026-01-05" duration="15" complete="100" expand="true"/>
+                <task id="44" name="Préparation dossier label RIP (Éducation Nationale)" color="#ffcc99" meeting="false" start="2026-01-26" duration="30" complete="100" expand="true"/>
+                <task id="45" name="Rédaction user guide (module CMG-ANG5)" color="#ffcc99" meeting="false" start="2026-03-02" duration="25" complete="100" expand="true"/>
+            </task>
+
+            <task id="49" name="✓ JALON : Bilan rétrospectif terminé" color="#ff0000" meeting="true" start="2026-04-17" duration="0" complete="100" expand="true"/>
+        </task>
+
+        <!-- ================================================================ -->
+        <!-- ANNÉE 1 : Validation produit-marché &amp; déploiement pilote     -->
+        <!-- ================================================================ -->
+        <task id="100" name="ANNÉE 1 : Validation produit-marché (M1-M12)" color="#d5e8d4" meeting="false" start="2026-05-01" duration="260" complete="0" expand="true">
+
+            <!-- T1 Année 1 -->
+            <task id="110" name="T1 (M1-M3) : Finalisation MVP &amp; lancement" color="#82b366" meeting="false" start="2026-05-01" duration="65" complete="0" expand="true">
+                <task id="111" name="Sprint 4 : Gamification (badges, progression, défis)" color="#82b366" meeting="false" start="2026-05-01" duration="15" complete="0" expand="true"/>
+                <task id="112" name="Sprint 5 : Chatbot pédagogique v2 &amp; amélioration IA Studio" color="#82b366" meeting="false" start="2026-05-22" duration="15" complete="0" expand="true"/>
+                <task id="113" name="Tests intensifs de charge &amp; correction bugs majeurs" color="#82b366" meeting="false" start="2026-06-12" duration="10" complete="0" expand="true"/>
+                <task id="114" name="Optimisation performances (&lt; 2s chargement)" color="#82b366" meeting="false" start="2026-06-26" duration="10" complete="0" expand="true"/>
+                <task id="115" name="Rédaction documentation utilisateur complète" color="#82b366" meeting="false" start="2026-07-06" duration="10" complete="0" expand="true"/>
+                <task id="116" name="Démarchage 3 établissements pilotes" color="#82b366" meeting="false" start="2026-05-01" duration="65" complete="0" expand="true"/>
+                <task id="117" name="Mise en production MVP stable" color="#82b366" meeting="false" start="2026-07-17" duration="5" complete="0" expand="true"/>
+                <task id="119" name="✓ JALON : MVP en production + 3 contrats pilotes" color="#ff0000" meeting="true" start="2026-07-31" duration="0" complete="0" expand="true"/>
+            </task>
+
+            <!-- T2 Année 1 -->
+            <task id="120" name="T2 (M4-M6) : Déploiement pilotes" color="#82b366" meeting="false" start="2026-08-03" duration="65" complete="0" expand="true">
+                <task id="121" name="Formation sur site équipes enseignantes (3 établ.)" color="#82b366" meeting="false" start="2026-08-03" duration="15" complete="0" expand="true"/>
+                <task id="122" name="Onboarding progressif des élèves" color="#82b366" meeting="false" start="2026-08-24" duration="20" complete="0" expand="true"/>
+                <task id="123" name="Collecte retours utilisateurs (questionnaires, feedback)" color="#82b366" meeting="false" start="2026-08-03" duration="65" complete="0" expand="true"/>
+                <task id="124" name="Itérations rapides produit (releases toutes les 2 sem.)" color="#82b366" meeting="false" start="2026-08-03" duration="65" complete="0" expand="true"/>
+                <task id="125" name="Lancement com digitale (site, blog, LinkedIn)" color="#82b366" meeting="false" start="2026-09-01" duration="30" complete="0" expand="true"/>
+                <task id="129" name="✓ JALON : 500 utilisateurs actifs, NPS &gt; 40" color="#ff0000" meeting="true" start="2026-10-30" duration="0" complete="0" expand="true"/>
+            </task>
+
+            <!-- T3 Année 1 -->
+            <task id="130" name="T3 (M7-M9) : Consolidation fonctionnelle" color="#82b366" meeting="false" start="2026-11-02" duration="65" complete="0" expand="true">
+                <task id="131" name="Export rapports PDF pour parents" color="#82b366" meeting="false" start="2026-11-02" duration="15" complete="0" expand="true"/>
+                <task id="132" name="Intégration calendrier externe (Google/Outlook)" color="#82b366" meeting="false" start="2026-11-23" duration="15" complete="0" expand="true"/>
+                <task id="133" name="Module communication chat enrichi" color="#82b366" meeting="false" start="2026-12-14" duration="15" complete="0" expand="true"/>
+                <task id="134" name="Détection prédictive décrochage (ML v1)" color="#82b366" meeting="false" start="2027-01-04" duration="20" complete="0" expand="true"/>
+                <task id="135" name="Stratégie content marketing (études de cas, webinaires)" color="#82b366" meeting="false" start="2026-11-02" duration="65" complete="0" expand="true"/>
+                <task id="136" name="Candidature appels à projets BPI France / EU" color="#82b366" meeting="false" start="2026-12-01" duration="30" complete="0" expand="true"/>
+                <task id="139" name="✓ JALON : 2 études de cas publiées, 2 dossiers soumis" color="#ff0000" meeting="true" start="2027-01-29" duration="0" complete="0" expand="true"/>
+            </task>
+
+            <!-- T4 Année 1 -->
+            <task id="140" name="T4 (M10-M12) : Bilan &amp; préparation scale-up" color="#82b366" meeting="false" start="2027-02-01" duration="65" complete="0" expand="true">
+                <task id="141" name="Analyse données d'usage &amp; priorisation roadmap Y2" color="#82b366" meeting="false" start="2027-02-01" duration="20" complete="0" expand="true"/>
+                <task id="142" name="Amélioration scalabilité technique" color="#82b366" meeting="false" start="2027-02-22" duration="20" complete="0" expand="true"/>
+                <task id="143" name="Automatisation onboarding &amp; self-service enseignant" color="#82b366" meeting="false" start="2027-03-22" duration="15" complete="0" expand="true"/>
+                <task id="144" name="Structuration offre commerciale (tarifs, CGV)" color="#82b366" meeting="false" start="2027-03-01" duration="20" complete="0" expand="true"/>
+                <task id="145" name="Recrutement commercial/chargé déploiement (si budget)" color="#82b366" meeting="false" start="2027-03-15" duration="30" complete="0" expand="true"/>
+                <task id="149" name="✓ JALON : CA 35k€ HT, financement public obtenu, rétention &gt;70%" color="#ff0000" meeting="true" start="2027-04-30" duration="0" complete="0" expand="true"/>
+            </task>
+        </task>
+
+        <!-- ================================================================ -->
+        <!-- ANNÉE 2 : Déploiement départemental &amp; montée en puissance    -->
+        <!-- ================================================================ -->
+        <task id="200" name="ANNÉE 2 : Déploiement départemental (M13-M24)" color="#dae8fc" meeting="false" start="2027-05-03" duration="260" complete="0" expand="true">
+
+            <!-- T1 Année 2 -->
+            <task id="210" name="T1 (M13-M15) : Stratégie départementale" color="#6c8ebf" meeting="false" start="2027-05-03" duration="65" complete="0" expand="true">
+                <task id="211" name="Identification département cible &amp; contact DANE" color="#6c8ebf" meeting="false" start="2027-05-03" duration="20" complete="0" expand="true"/>
+                <task id="212" name="Proposition pilote subventionné (conseil départemental)" color="#6c8ebf" meeting="false" start="2027-05-31" duration="20" complete="0" expand="true"/>
+                <task id="213" name="Participation salon Educatec-Educatice" color="#6c8ebf" meeting="false" start="2027-06-01" duration="5" complete="0" expand="true"/>
+                <task id="214" name="Campagnes LinkedIn Ads directions d'établissements" color="#6c8ebf" meeting="false" start="2027-05-03" duration="65" complete="0" expand="true"/>
+                <task id="215" name="Partenariats réseaux d'écoles privées" color="#6c8ebf" meeting="false" start="2027-06-01" duration="45" complete="0" expand="true"/>
+                <task id="219" name="✓ JALON : +10 nouveaux établissements signés" color="#ff0000" meeting="true" start="2027-07-30" duration="0" complete="0" expand="true"/>
+            </task>
+
+            <!-- T2 Année 2 -->
+            <task id="220" name="T2 (M16-M18) : Industrialisation" color="#6c8ebf" meeting="false" start="2027-08-02" duration="65" complete="0" expand="true">
+                <task id="221" name="Onboarding automatisé (parcours découverte interactif)" color="#6c8ebf" meeting="false" start="2027-08-02" duration="20" complete="0" expand="true"/>
+                <task id="222" name="Migration cloud scalable (Kubernetes si nécessaire)" color="#6c8ebf" meeting="false" start="2027-08-30" duration="25" complete="0" expand="true"/>
+                <task id="223" name="Chatbot IA avec mémoire conversationnelle" color="#6c8ebf" meeting="false" start="2027-09-27" duration="20" complete="0" expand="true"/>
+                <task id="224" name="Génération examens blancs complets" color="#6c8ebf" meeting="false" start="2027-10-04" duration="15" complete="0" expand="true"/>
+                <task id="229" name="✓ JALON : Support 10 000 utilisateurs simultanés" color="#ff0000" meeting="true" start="2027-10-29" duration="0" complete="0" expand="true"/>
+            </task>
+
+            <!-- T3 Année 2 -->
+            <task id="230" name="T3 (M19-M21) : Consolidation marché" color="#6c8ebf" meeting="false" start="2027-11-01" duration="65" complete="0" expand="true">
+                <task id="231" name="Dossier agrément Éducation Nationale" color="#6c8ebf" meeting="false" start="2027-11-01" duration="30" complete="0" expand="true"/>
+                <task id="232" name="Programme ambassadeurs enseignants" color="#6c8ebf" meeting="false" start="2027-11-15" duration="40" complete="0" expand="true"/>
+                <task id="233" name="Partenariats éditeurs contenus pédagogiques" color="#6c8ebf" meeting="false" start="2027-12-01" duration="30" complete="0" expand="true"/>
+                <task id="239" name="✓ JALON : 20 établ., 500 enseignants individuels" color="#ff0000" meeting="true" start="2028-01-28" duration="0" complete="0" expand="true"/>
+            </task>
+
+            <!-- T4 Année 2 -->
+            <task id="240" name="T4 (M22-M24) : Bilan &amp; préparation national" color="#6c8ebf" meeting="false" start="2028-01-31" duration="65" complete="0" expand="true">
+                <task id="241" name="Analyse LTV, CAC, rétention, NPS" color="#6c8ebf" meeting="false" start="2028-01-31" duration="15" complete="0" expand="true"/>
+                <task id="242" name="API intégration SI établissements &amp; SSO entreprise" color="#6c8ebf" meeting="false" start="2028-02-21" duration="25" complete="0" expand="true"/>
+                <task id="243" name="Gestion multi-établissements pour groupes scolaires" color="#6c8ebf" meeting="false" start="2028-03-20" duration="20" complete="0" expand="true"/>
+                <task id="244" name="Structuration juridique/financière (levée optionnelle)" color="#6c8ebf" meeting="false" start="2028-03-01" duration="40" complete="0" expand="true"/>
+                <task id="249" name="✓ JALON : CA 410k€ HT, 25 établ., prêt pour national" color="#ff0000" meeting="true" start="2028-04-28" duration="0" complete="0" expand="true"/>
+            </task>
+        </task>
+
+        <!-- ================================================================ -->
+        <!-- ANNÉE 3 : Déploiement national &amp; expansion européenne        -->
+        <!-- ================================================================ -->
+        <task id="300" name="ANNÉE 3 : National &amp; Europe (M25-M36)" color="#fff2cc" meeting="false" start="2028-05-01" duration="261" complete="0" expand="true">
+
+            <!-- T1 Année 3 -->
+            <task id="310" name="T1 (M25-M27) : Déploiement multi-régional" color="#d6b656" meeting="false" start="2028-05-01" duration="65" complete="0" expand="true">
+                <task id="311" name="Ouverture 3-4 régions (IDF, ARA, Nv-Aquitaine, PACA)" color="#d6b656" meeting="false" start="2028-05-01" duration="30" complete="0" expand="true"/>
+                <task id="312" name="Recrutement commerciaux régionaux" color="#d6b656" meeting="false" start="2028-05-15" duration="30" complete="0" expand="true"/>
+                <task id="313" name="Relations presse &amp; conférences académiques" color="#d6b656" meeting="false" start="2028-05-01" duration="65" complete="0" expand="true"/>
+                <task id="314" name="Module classes préparatoires (colles virtuelles)" color="#d6b656" meeting="false" start="2028-06-01" duration="30" complete="0" expand="true"/>
+                <task id="315" name="Module formations professionnelles (certifications)" color="#d6b656" meeting="false" start="2028-06-15" duration="30" complete="0" expand="true"/>
+                <task id="319" name="✓ JALON : +30 nouveaux établissements en T1" color="#ff0000" meeting="true" start="2028-07-28" duration="0" complete="0" expand="true"/>
+            </task>
+
+            <!-- T2 Année 3 -->
+            <task id="320" name="T2 (M28-M30) : Innovation IA avancée" color="#d6b656" meeting="false" start="2028-07-31" duration="65" complete="0" expand="true">
+                <task id="321" name="Analyse prédictive réussite examens (bac/brevet)" color="#d6b656" meeting="false" start="2028-07-31" duration="25" complete="0" expand="true"/>
+                <task id="322" name="Parcours révision optimisés personnalisés" color="#d6b656" meeting="false" start="2028-09-01" duration="25" complete="0" expand="true"/>
+                <task id="323" name="Détection troubles apprentissage (analyse comportementale)" color="#d6b656" meeting="false" start="2028-09-25" duration="20" complete="0" expand="true"/>
+                <task id="324" name="Lancement lab recherche IA éducative + papers" color="#d6b656" meeting="false" start="2028-08-15" duration="50" complete="0" expand="true"/>
+                <task id="329" name="✓ JALON : Leader technologique EdTech français" color="#ff0000" meeting="true" start="2028-10-27" duration="0" complete="0" expand="true"/>
+            </task>
+
+            <!-- T3 Année 3 -->
+            <task id="330" name="T3 (M31-M33) : Expansion internationale" color="#d6b656" meeting="false" start="2028-10-30" duration="65" complete="0" expand="true">
+                <task id="331" name="Traduction interface en anglais" color="#d6b656" meeting="false" start="2028-10-30" duration="20" complete="0" expand="true"/>
+                <task id="332" name="Adaptation programmes belges &amp; suisses" color="#d6b656" meeting="false" start="2028-11-27" duration="20" complete="0" expand="true"/>
+                <task id="333" name="Structuration juridique international (filiale)" color="#d6b656" meeting="false" start="2028-12-01" duration="30" complete="0" expand="true"/>
+                <task id="334" name="Pilotes Belgique/Suisse (2-3 établissements)" color="#d6b656" meeting="false" start="2028-12-18" duration="30" complete="0" expand="true"/>
+                <task id="335" name="Exploration marchés adjacents (Acadomia, formation)" color="#d6b656" meeting="false" start="2028-11-01" duration="45" complete="0" expand="true"/>
+                <task id="339" name="✓ JALON : 2 partenariats internationaux signés" color="#ff0000" meeting="true" start="2029-01-26" duration="0" complete="0" expand="true"/>
+            </task>
+
+            <!-- T4 Année 3 -->
+            <task id="340" name="T4 (M34-M36) : Bilan triennal &amp; vision 5 ans" color="#d6b656" meeting="false" start="2029-01-29" duration="66" complete="0" expand="true">
+                <task id="341" name="Consolidation position leader français" color="#d6b656" meeting="false" start="2029-01-29" duration="30" complete="0" expand="true"/>
+                <task id="342" name="Planification stratégique 5 ans" color="#d6b656" meeting="false" start="2029-02-26" duration="20" complete="0" expand="true"/>
+                <task id="343" name="Nouvelles sources revenus (licences, données anonymisées)" color="#d6b656" meeting="false" start="2029-03-01" duration="30" complete="0" expand="true"/>
+                <task id="344" name="Formations certifiantes enseignants IA pédagogique" color="#d6b656" meeting="false" start="2029-03-15" duration="25" complete="0" expand="true"/>
+                <task id="349" name="✓ JALON FINAL : CA 1.18M€, 100 établ., rentabilité &gt;1M€" color="#ff0000" meeting="true" start="2029-04-27" duration="0" complete="0" expand="true"/>
+            </task>
+        </task>
+
+    </tasks>
+    <resources>
+        <resource id="1" name="Luis Doudeau" function="Default:1" contacts="sphere.saas@gmail.com" phone="">
+            <rate name="standard" value="0"/>
+        </resource>
+        <resource id="2" name="Thomas Faucher" function="Default:0" contacts="" phone="">
+            <rate name="standard" value="0"/>
+        </resource>
+        <resource id="3" name="Maxym Charpentier" function="Default:0" contacts="" phone="">
+            <rate name="standard" value="0"/>
+        </resource>
+        <resource id="4" name="Ayman El Mechta" function="Default:0" contacts="" phone="">
+            <rate name="standard" value="0"/>
+        </resource>
+        <resource id="5" name="Jonathan Jory" function="Default:0" contacts="" phone="">
+            <rate name="standard" value="0"/>
+        </resource>
+    </resources>
+    <allocations>
+        <allocation task-id="11" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="12" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="13" resource-id="3" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="14" resource-id="5" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="15" resource-id="3" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="21" resource-id="3" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="22" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="23" resource-id="5" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="24" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="25" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="26" resource-id="4" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="31" resource-id="5" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="32" resource-id="3" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="33" resource-id="5" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="41" resource-id="4" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="42" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="43" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="44" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="45" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    </allocations>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>
